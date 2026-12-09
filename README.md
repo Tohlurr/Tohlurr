@@ -9,7 +9,7 @@ Whether I'm onboarding a new hire, untangling a complex access discrepancy, or p
 
 ---
 
-###  Core Competencies
+### 🧠 Core Competencies
 
 *   **Full-Cycle JML Management:** Orchestrating the complete Joiner, Mover, and Leaver lifecycle to eliminate unauthorized access and "ghost accounts."
 *   **User Access Reviews (UAR):** Driving recertification campaigns and collaborating with app owners to eliminate excessive permissions and enforce Zero Trust.
@@ -19,7 +19,7 @@ Whether I'm onboarding a new hire, untangling a complex access discrepancy, or p
 
 ---
 
-###  Tech Arsenal
+### 🛠️ Tech Arsenal
 
 | Category | Tools / Technologies |
 | :--- | :--- |
@@ -31,7 +31,7 @@ Whether I'm onboarding a new hire, untangling a complex access discrepancy, or p
 
 ---
 
-###  Featured Projects & Operational Impact
+### 🚀 Featured Projects & Operational Impact
 
 **[Halisan Enterprise] — User Access Reviews (UAR) & Audits**
 *   **The Challenge:** The enterprise required a clean sweep of user entitlements before an upcoming security audit.
@@ -50,7 +50,7 @@ Whether I'm onboarding a new hire, untangling a complex access discrepancy, or p
 
 ---
 
-###  Professional Focus
+### 🎯 Professional Focus
 
 *   Secure identity lifecycle management
 *   Enforcement of least privilege
@@ -58,9 +58,9 @@ Whether I'm onboarding a new hire, untangling a complex access discrepancy, or p
 
 ---
 
-###  Education & Certifications
+### 🎓 Education & Certifications
 
-*   **CompTIA Security in progress+**
+*   **CompTIA Security+**
 *   **ISO 27001**
 
 ---
